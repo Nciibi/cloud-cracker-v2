@@ -1,0 +1,17 @@
+[project]
+name = "cloudcracker"
+version = "2.0.0"
+description = "Professional Multi-Cloud Offensive Framework"
+authors = [{name="Ahmed"}]
+dependencies = [
+    "boto3",
+    "azure-identity",
+    "google-cloud-storage",
+    "click",
+    "rich",
+    "jinja2",
+    "weasyprint"
+]
+
+[project.scripts]
+cloudcracker = "cloudcracker.main:main"
